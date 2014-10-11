@@ -1,0 +1,1 @@
+You can get latest stable version of WP Idea Stream on its [WordPress.org repository](https://wordpress.org/plugins/wp-idea-stream/)
