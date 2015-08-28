@@ -15,3 +15,7 @@ Here's an example of a [wp-idea-stream-custom.php](https://gist.github.com/imath
 
 # On Multisite configs, a custom file for each blog!
 When using WP Idea Stream on a multisite config, it can be interesting to include some custom features that can be different for each or some blogs. Since version 2.2.0 of the plugin, it's of course always possible to add a global ```wp-idea-stream-custom.php``` file that will be loaded for each blog, but it's also possible to add a custom file for the current blog by creating a file named: ```wp-idea-stream-custom-[blog_id].php``` where you can replace [blog_id] with the blog id of the blog you wish to include very specific features to.
+
+![Custom file for blog 2](https://farm1.staticflickr.com/768/20758993768_b90bbc4860_o.png)
+
+For example: as shown on the above image, you can add a ```wp-idea-stream-custom-2.php``` file which will only be loaded when the current blog of the network being browsed is the one having the ID == 2.
